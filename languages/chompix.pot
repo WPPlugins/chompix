@@ -1,0 +1,757 @@
+# Copyright (C) 2026 Chompix
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Chompix 0.1.0\n"
+"Report-Msgid-Bugs-To: https://chompix.top\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: chompix\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: chompix.php
+msgid "Chompix"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: chompix.php
+msgid "https://chompix.top"
+msgstr ""
+
+#. Description of the plugin
+#: chompix.php
+msgid "Converts your images to AVIF and WebP in the cloud. Needs nothing from your hosting: no GD, no Imagick, no server configuration."
+msgstr ""
+
+#: src/Audit.php:117
+msgid "There are WebP/AVIF versions that Chompix did not create"
+msgstr ""
+
+#. translators: %d: number of files.
+#: src/Audit.php:120
+#, php-format
+msgid "We found %d .webp or .avif file next to your images that another plugin left behind. Chompix does not modify or serve it: that image keeps its previous version until you delete the file."
+msgid_plural "We found %d .webp or .avif files next to your images that another plugin left behind. Chompix does not modify or serve them: those images keep their previous version until you delete those files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Audit.php:134
+msgid "WordPress is already set up to save your images in another format"
+msgstr ""
+
+#: src/Audit.php:135
+msgid "A plugin or your theme uses the image_editor_output_format filter, so WordPress generates the sizes in WebP or AVIF on its own. Chompix still works, but you should turn that option off to avoid converting twice."
+msgstr ""
+
+#: src/Audit.php:142
+msgid "Nginx server"
+msgstr ""
+
+#: src/Audit.php:143
+msgid "Nginx does not read .htaccess files. The <picture> delivery mode works without touching the server configuration."
+msgstr ""
+
+#: src/Audit.php:151
+msgid "No conflicts"
+msgstr ""
+
+#: src/Audit.php:152
+msgid "We found no other image converters, active or past."
+msgstr ""
+
+#. translators: %s: option name.
+#: src/Audit.php:189
+#, php-format
+msgid "option %s"
+msgstr ""
+
+#. translators: %s: post meta key.
+#: src/Audit.php:195
+#, php-format
+msgid "metadata %s"
+msgstr ""
+
+#. translators: %s: folder name.
+#: src/Audit.php:201
+#, php-format
+msgid "folder %s"
+msgstr ""
+
+#: src/Audit.php:209
+msgid "rules in .htaccess"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Audit.php:215
+#, php-format
+msgid "%s is active and also converts or serves your images. Using both at once duplicates the work and can serve different versions of the same image. We recommend deactivating one of them."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Audit.php:217
+#, php-format
+msgid "Your .htaccess file still has rules from %s that rewrite images. Chompix leaves them alone and will only use the <picture> mode. If you no longer use that plugin, ask your hosting provider to remove those rules."
+msgstr ""
+
+#: src/Audit.php:219
+msgid "This plugin names its files the same way as Chompix (photo.jpg.webp); Chompix never overwrites a file it did not create."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Audit.php:222
+#, php-format
+msgid "%s may conflict with Chompix"
+msgstr ""
+
+#: src/Audit.php:227
+msgid "installed but not active"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Audit.php:233
+#, php-format
+msgid "Leftovers from %s"
+msgstr ""
+
+#. translators: 1: plugin name, 2: list of leftovers.
+#: src/Audit.php:235
+#, php-format
+msgid "%1$s was installed on this site (%2$s). Chompix does not delete anything from other plugins and does not overwrite their files."
+msgstr ""
+
+#: src/Bulk.php:225
+#: src/Bulk.php:244
+#: src/Cli.php:51
+#: src/Cli.php:112
+msgid "The API key is missing (Settings → Chompix)."
+msgstr ""
+
+#: src/Cli.php:62
+msgid "Give attachment IDs or --failed."
+msgstr ""
+
+#. translators: %d: attachment ID.
+#: src/Cli.php:70
+#, php-format
+msgid "%d: not an image with metadata."
+msgstr ""
+
+#. translators: %d: attachment ID.
+#: src/Cli.php:78
+#, php-format
+msgid "%d: converted."
+msgstr ""
+
+#: src/Cli.php:80
+msgid "no status"
+msgstr ""
+
+#. translators: 1: images converted, 2: images requested.
+#: src/Cli.php:85
+#, php-format
+msgid "%1$d of %2$d converted."
+msgstr ""
+
+#. translators: 1: images, 2: converted, 3: with errors, 4: pending.
+#: src/Cli.php:127
+#, php-format
+msgid "Library: %1$d images, %2$d converted, %3$d with errors, %4$d pending."
+msgstr ""
+
+#: src/Cli.php:133
+msgid "Done."
+msgstr ""
+
+#: src/Cli.php:133
+msgid "The service has the request."
+msgstr ""
+
+#: src/Cli.php:152
+msgid "WARNING"
+msgstr ""
+
+#: src/Cli.php:153
+msgid "CONFLICT"
+msgstr ""
+
+#: src/Cli.php:160
+msgid "Delivery through server rules is disabled: another plugin has rules in .htaccess."
+msgstr ""
+
+#. translators: %d: number of conflicts.
+#: src/Cli.php:165
+#, php-format
+msgid "%d conflict."
+msgid_plural "%d conflicts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Cli.php:167
+msgid "No conflicts found."
+msgstr ""
+
+#: src/Cli.php:185
+msgid "Same-URL delivery is active."
+msgstr ""
+
+#. translators: %s: status code (failed, cdn, blocked, off).
+#: src/Cli.php:188
+#, php-format
+msgid "Same-URL delivery is not active (%s). Images are delivered with <picture>."
+msgstr ""
+
+#. translators: 1: converted, 2: with errors, 3: pending.
+#: src/Cli.php:206
+#, php-format
+msgid "%1$d converted, %2$d with errors, %3$d pending."
+msgstr ""
+
+#: src/Cli.php:208
+msgid "The image quota is used up. The remaining images will be converted when there is quota again."
+msgstr ""
+
+#. translators: %d: pending images.
+#: src/Cli.php:213
+#, php-format
+msgid "%d images are still pending and no progress is being made."
+msgstr ""
+
+#: src/Cli.php:215
+msgid "No images left to convert."
+msgstr ""
+
+#: src/Client.php:79
+#: src/Client.php:369
+msgid "Could not connect to the Chompix service."
+msgstr ""
+
+#: src/Client.php:85
+#: src/Settings.php:345
+msgid "That email address does not look valid."
+msgstr ""
+
+#: src/Client.php:87
+msgid "Too many requests. Wait an hour and try again, or check your inbox: the key may already be there."
+msgstr ""
+
+#: src/Client.php:89
+msgid "We could not send the email. Try again in a few minutes."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Client.php:92
+#: src/Client.php:399
+#, php-format
+msgid "The service responded with an error (%d)."
+msgstr ""
+
+#: src/Client.php:116
+#: src/Client.php:148
+#: src/Client.php:358
+msgid "The service responded with an unexpected format."
+msgstr ""
+
+#: src/Client.php:161
+msgid "Turn on the watermark and, if you use a logo, choose a PNG image."
+msgstr ""
+
+#: src/Client.php:203
+msgid "The original image could not be read."
+msgstr ""
+
+#: src/Client.php:242
+#: src/Client.php:258
+msgid "The service returned an invalid download URL."
+msgstr ""
+
+#. translators: %s: error code from the service.
+#: src/Client.php:355
+#, php-format
+msgid "The service rejected the request (%s)."
+msgstr ""
+
+#. translators: %s: renewal date.
+#: src/Client.php:383
+#, php-format
+msgid "You have reached your plan's photo limit for this period. It renews on %s."
+msgstr ""
+
+#: src/Client.php:384
+msgid "You have reached your plan's photo limit for this period."
+msgstr ""
+
+#: src/Client.php:387
+msgid "The API key is not valid."
+msgstr ""
+
+#: src/Client.php:389
+msgid "The service is busy. Try again later."
+msgstr ""
+
+#: src/Client.php:391
+msgid "The conversion took too long. Try again later."
+msgstr ""
+
+#: src/Client.php:393
+msgid "This image format is not converted (only JPEG, PNG and WebP)."
+msgstr ""
+
+#: src/Client.php:396
+msgid "The image exceeds the maximum size the service accepts."
+msgstr ""
+
+#: src/Converter.php:279
+msgid "The download of the converted images was incomplete. Try again later."
+msgstr ""
+
+#: src/Converter.php:285
+msgid "The download could not be read."
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Rewrite.php:122
+#, php-format
+msgid "Your site did not answer the test request: %s"
+msgstr ""
+
+#: src/Rewrite.php:126
+msgid "Your site is behind Cloudflare, which would cache one format for everyone. Images keep being delivered with <picture>, which is safe with any CDN."
+msgstr ""
+
+#. translators: %s: image format (AVIF, WebP or JPEG).
+#: src/Rewrite.php:130
+#, php-format
+msgid "The server did not return the %s test image. It probably does not read .htaccess files (nginx) or rewriting is disabled."
+msgstr ""
+
+#: src/Rewrite.php:133
+msgid "The server does not send the Vary: Accept header, so a cache could serve the wrong format."
+msgstr ""
+
+#: src/Rewrite.php:136
+msgid "Every image on your site, including CSS backgrounds, is delivered as AVIF or WebP from the same URL."
+msgstr ""
+
+#: src/Rewrite.php:147
+msgid "Turned off in the settings. Images are delivered with <picture>."
+msgstr ""
+
+#: src/Rewrite.php:149
+msgid "Another image plugin has rules or files of its own. Chompix does not add server rules so it never serves files it did not create; images are delivered with <picture>."
+msgstr ""
+
+#: src/Rewrite.php:229
+msgid "Chompix could not copy its test image to the uploads folder."
+msgstr ""
+
+#: src/Rewrite.php:233
+#: src/Rewrite.php:238
+msgid "The .htaccess file of the uploads folder is not writable."
+msgstr ""
+
+#. translators: %d: photos converted.
+#: src/Settings.php:134
+#, php-format
+msgid "%d photos converted this period, no limit"
+msgstr ""
+
+#. translators: 1: photos converted, 2: limit, 3: renewal date.
+#: src/Settings.php:136
+#, php-format
+msgid "%1$d of %2$d photos this period · renews on %3$s"
+msgstr ""
+
+#. translators: 1: plan name, 2: usage.
+#: src/Settings.php:138
+#, php-format
+msgid "%1$s plan · %2$s"
+msgstr ""
+
+#: src/Settings.php:151
+msgid "Free"
+msgstr ""
+
+#: src/Settings.php:152
+msgid "Starter"
+msgstr ""
+
+#: src/Settings.php:153
+msgid "Growth"
+msgstr ""
+
+#: src/Settings.php:154
+msgid "Pro"
+msgstr ""
+
+#: src/Settings.php:155
+msgid "Starter yearly"
+msgstr ""
+
+#: src/Settings.php:156
+msgid "Growth yearly"
+msgstr ""
+
+#: src/Settings.php:157
+msgid "Pro yearly"
+msgstr ""
+
+#: src/Settings.php:158
+msgid "Internal"
+msgstr ""
+
+#: src/Settings.php:197
+msgid "Choose the logo (PNG with transparency)"
+msgstr ""
+
+#: src/Settings.php:198
+msgid "Use this logo"
+msgstr ""
+
+#: src/Settings.php:199
+msgid "Generating preview…"
+msgstr ""
+
+#: src/Settings.php:200
+msgid "The preview could not be generated."
+msgstr ""
+
+#: src/Settings.php:211
+#: src/Settings.php:309
+#: src/Settings.php:338
+#: src/Settings.php:369
+#: src/Settings.php:416
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: src/Settings.php:215
+#: src/Settings.php:315
+msgid "Save your API key first."
+msgstr ""
+
+#: src/Settings.php:236
+msgid "Settings"
+msgstr ""
+
+#: src/Settings.php:275
+msgid "The service address must start with https://."
+msgstr ""
+
+#: src/Settings.php:325
+msgid "Connected. Chompix is ready to convert your images."
+msgstr ""
+
+#. translators: %s: email address.
+#: src/Settings.php:356
+#, php-format
+msgid "Done. We sent your API key to %s. Paste it below and save."
+msgstr ""
+
+#: src/Settings.php:376
+msgid "Paused. Images already converted stay converted."
+msgstr ""
+
+#. translators: %d: images that will be converted again.
+#: src/Settings.php:382
+#, php-format
+msgid "Failed images sent to convert again: %d. Reload this page to follow the progress."
+msgstr ""
+
+#: src/Settings.php:383
+msgid "Converting your library in the background. You can close this page; reload it to follow the progress."
+msgstr ""
+
+#: src/Settings.php:456
+msgid "Add your API key to start converting. Until there is a key, the plugin does not connect to any server."
+msgstr ""
+
+#: src/Settings.php:464
+msgid "API key"
+msgstr ""
+
+#: src/Settings.php:470
+msgid "Service"
+msgstr ""
+
+#: src/Settings.php:473
+msgid "Leave it as is unless Chompix support gives you a different address."
+msgstr ""
+
+#: src/Settings.php:478
+msgid "By saving your key you agree that the images you upload to the media library are sent to Chompix servers to be converted to AVIF and WebP. The originals are deleted as soon as the conversion finishes, and the converted copies as soon as your site downloads them, within 24 hours at most."
+msgstr ""
+
+#: src/Settings.php:482
+msgid "Save changes"
+msgstr ""
+
+#: src/Settings.php:488
+msgid "Test connection"
+msgstr ""
+
+#: src/Settings.php:494
+msgid "Check delivery again"
+msgstr ""
+
+#: src/Settings.php:515
+msgid "Converting in the background…"
+msgstr ""
+
+#: src/Settings.php:516
+msgid "Finished."
+msgstr ""
+
+#: src/Settings.php:517
+msgid "Paused: your plan's photo limit for this period was reached. It resumes when the plan renews, or click Resume after upgrading."
+msgstr ""
+
+#: src/Settings.php:518
+msgid "Stopped."
+msgstr ""
+
+#: src/Settings.php:519
+msgid "Paused."
+msgstr ""
+
+#: src/Settings.php:532
+msgid "Library"
+msgstr ""
+
+#. translators: 1: images in the library, 2: converted, 3: pending, 4: failed.
+#: src/Settings.php:537
+#, php-format
+msgid "%1$d images · %2$d converted · %3$d pending · %4$d failed"
+msgstr ""
+
+#. translators: %s: technical error code, e.g. http_403 or timeout.
+#: src/Settings.php:553
+#, php-format
+msgid "The Chompix service could not reach your site (%s). Make sure the WordPress REST API answers from the internet: a firewall, a security plugin or a maintenance mode can block it. Then click Resume."
+msgstr ""
+
+#: src/Settings.php:563
+msgid "Pause"
+msgstr ""
+
+#: src/Settings.php:565
+msgid "Convert the whole library"
+msgstr ""
+
+#: src/Settings.php:565
+msgid "Resume"
+msgstr ""
+
+#: src/Settings.php:568
+msgid "Retry failed"
+msgstr ""
+
+#: src/Settings.php:572
+msgid "Our service converts the images that were already in your library in small batches, so your hosting stays responsive. Each image uses one credit of your plan."
+msgstr ""
+
+#: src/Settings.php:582
+msgid "No API key yet?"
+msgstr ""
+
+#: src/Settings.php:587
+msgid "Email"
+msgstr ""
+
+#: src/Settings.php:589
+msgid "Get a free API key"
+msgstr ""
+
+#. translators: %d: photos per month on the free plan.
+#: src/Settings.php:595
+#, php-format
+msgid "The free plan converts %d photos a month. We send this email address to Chompix to create your account and email you the key; nothing else is sent until you save the key."
+msgstr ""
+
+#: src/Settings.php:599
+msgid "Privacy policy"
+msgstr ""
+
+#: src/Settings.php:614
+msgid "Top left"
+msgstr ""
+
+#: src/Settings.php:615
+msgid "Top center"
+msgstr ""
+
+#: src/Settings.php:616
+msgid "Top right"
+msgstr ""
+
+#: src/Settings.php:617
+msgid "Center left"
+msgstr ""
+
+#: src/Settings.php:618
+msgid "Center"
+msgstr ""
+
+#: src/Settings.php:619
+msgid "Center right"
+msgstr ""
+
+#: src/Settings.php:620
+msgid "Bottom left"
+msgstr ""
+
+#: src/Settings.php:621
+msgid "Bottom center"
+msgstr ""
+
+#: src/Settings.php:622
+msgid "Bottom right"
+msgstr ""
+
+#: src/Settings.php:626
+msgid "Watermark"
+msgstr ""
+
+#: src/Settings.php:627
+msgid "Stamp your logo or a text on the AVIF and WebP versions of your images. It is applied on our servers; your original files are not modified."
+msgstr ""
+
+#: src/Settings.php:630
+msgid "Enable"
+msgstr ""
+
+#: src/Settings.php:631
+msgid "Add a watermark to new images"
+msgstr ""
+
+#: src/Settings.php:634
+msgid "Type"
+msgstr ""
+
+#: src/Settings.php:636
+#: src/Settings.php:641
+msgid "Text"
+msgstr ""
+
+#: src/Settings.php:637
+msgid "Logo (PNG)"
+msgstr ""
+
+#: src/Settings.php:657
+msgid "Shadow"
+msgstr ""
+
+#: src/Settings.php:661
+msgid "Logo"
+msgstr ""
+
+#: src/Settings.php:665
+msgid "Choose logo"
+msgstr ""
+
+#: src/Settings.php:666
+msgid "PNG with a transparent background, 2000 px at most. That logo never gets a watermark."
+msgstr ""
+
+#: src/Settings.php:670
+msgid "Position"
+msgstr ""
+
+#: src/Settings.php:682
+msgid "Opacity"
+msgstr ""
+
+#: src/Settings.php:683
+msgid "Size (relative to the image width)"
+msgstr ""
+
+#: src/Settings.php:684
+msgid "Margin (relative to the image width)"
+msgstr ""
+
+#: src/Settings.php:697
+msgid "Minimum size"
+msgstr ""
+
+#: src/Settings.php:699
+msgid "Do not watermark images narrower than"
+msgstr ""
+
+#: src/Settings.php:701
+msgid "px (keeps thumbnails clean)."
+msgstr ""
+
+#: src/Settings.php:705
+msgid "Exclude"
+msgstr ""
+
+#: src/Settings.php:708
+msgid "Folders inside uploads that get no watermark, one per line."
+msgstr ""
+
+#. translators: %s: image format.
+#: src/Settings.php:716
+#, php-format
+msgid "Do not watermark %s"
+msgstr ""
+
+#: src/Settings.php:721
+msgid "Preview"
+msgstr ""
+
+#: src/Settings.php:723
+msgid "Show preview"
+msgstr ""
+
+#: src/Settings.php:740
+msgid "Active"
+msgstr ""
+
+#: src/Settings.php:741
+msgid "Not available on this server"
+msgstr ""
+
+#: src/Settings.php:742
+msgid "CDN detected"
+msgstr ""
+
+#: src/Settings.php:743
+msgid "Paused because of another image plugin"
+msgstr ""
+
+#: src/Settings.php:744
+msgid "Off"
+msgstr ""
+
+#: src/Settings.php:748
+msgid "Delivery"
+msgstr ""
+
+#: src/Settings.php:749
+msgid "Chompix always wraps your images in <picture>, which works on any server and any CDN. When the server allows it, it also delivers AVIF or WebP from the same image URL, which covers CSS backgrounds and page-builder widgets too."
+msgstr ""
+
+#: src/Settings.php:752
+msgid "Same-URL delivery"
+msgstr ""
+
+#: src/Settings.php:754
+msgid "Use server rules when they work on this site (recommended)"
+msgstr ""
+
+#: src/Settings.php:760
+msgid "On nginx, ask your hosting provider to add this block to the site configuration, then check again:"
+msgstr ""
+
+#: src/Settings.php:779
+msgid "Site check"
+msgstr ""
+
+#: src/Settings.php:780
+msgid "We look for other image plugins, active or previously installed, to avoid conflicts with them. Chompix never deletes or modifies what other plugins left behind."
+msgstr ""
